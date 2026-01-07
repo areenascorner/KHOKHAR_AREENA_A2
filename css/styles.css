@@ -1,0 +1,142 @@
+html {
+  scroll-behavior: smooth;
+}
+
+h1 {
+    font-size: 2rem;
+    font-size: clamp(2rem, 0.7179487179487178rem + 5.47008547008547vw, 4rem);
+}
+
+.navbar {
+  background-color: black;
+  padding: 10px 20px;
+  position: relative;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-family: 'Nunito Sans', sans-serif;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.logo a {
+  color: white;
+  text-decoration: none;
+  font-size: 24px;
+  font-weight: 700;
+  font-family: 'Oleo Script Swash Caps', cursive;
+  padding-left: 10px;
+}
+
+.navbar a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.navbar ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: flex-end;
+  gap: 20px;
+  flex-grow: 1;
+  z-index: 1000;
+}
+
+.navbar ul li {
+  padding-right: 10px;
+}
+
+.navbar ul li a {
+  color: white;
+  text-decoration: none;
+  padding: 10px 20px;
+  display: inline-block;
+  font-weight: 500;
+  transition: color 0.3s ease-in-out;
+}
+
+.navbar ul li a:hover {
+  color: coral;
+  transform: scale(1.1);
+}
+
+.menu-toggle {
+  display: none;
+}
+
+.hamburger {
+  font-size: 30px;
+  color: white;
+  display: none;
+  cursor: pointer;
+}
+
+.hamburger:hover {
+  color: coral;
+}
+
+@media (max-width: 768px) {
+  .hamburger {
+    display: block;
+  }
+
+  .navbar ul {
+    display: none;
+    flex-direction: column;
+    position: absolute;
+    top: 60px;
+    left: 0;
+    background-color: rgba(0, 0, 0, 0.9);
+    width: 100%;
+    padding: 10px 0;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+    backdrop-filter: blur(10px);
+  }
+
+  .menu-toggle:checked + .hamburger + ul {
+    display: flex;
+  }
+
+  .navbar ul li {
+    margin-left: 0;
+    text-align: center;
+  }
+
+  .navbar ul li a:hover {
+    color: #FF5733;
+    transform: scale(1.1);
+  }
+}
+
+footer {
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 20px 0;
+    font-family: 'Nunito Sans', sans-serif;
+    margin-top: 50px;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.footer-logo a {
+    font-size: 24px;
+    font-family: 'Oleo Script Swash Caps', cursive;
+    color: white;
+    text-decoration: none;
+}
+
+footer p {
+    margin-top: 20px;
+    font-size: 12px;
+}
